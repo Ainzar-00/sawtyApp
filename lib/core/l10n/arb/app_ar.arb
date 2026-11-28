@@ -1,0 +1,117 @@
+{
+  "@@locale": "ar",
+  "appName": "صوتي",
+  "appSlogan": "صوتي مسموع",
+
+  "common_cancel": "إلغاء",
+  "common_confirm": "تأكيد",
+  "common_retry": "إعادة المحاولة",
+  "common_save": "حفظ",
+  "common_delete": "حذف",
+  "common_close": "إغلاق",
+  "common_loading": "جاري التحميل...",
+  "common_error": "حدث خطأ غير متوقع",
+  "common_offline": "لا يوجد اتصال بالإنترنت",
+  "common_pullToRefresh": "اسحب للتحديث",
+  "common_seeAll": "عرض الكل",
+  "common_search": "بحث...",
+  "common_filter": "تصفية",
+  "common_all": "الكل",
+  "common_active": "نشط",
+  "common_closed": "مغلق",
+  "common_draft": "مسودة",
+
+  "nav_home": "الرئيسية",
+  "nav_polls": "استطلاعات",
+  "nav_petitions": "عرائض",
+  "nav_groups": "مجموعات",
+  "nav_notifications": "إشعارات",
+  "nav_profile": "الملف الشخصي",
+
+  "auth_login": "تسجيل الدخول",
+  "auth_register": "إنشاء حساب",
+  "auth_email": "البريد الإلكتروني",
+  "auth_password": "كلمة المرور",
+  "auth_username": "اسم المستخدم",
+  "auth_firstName": "الاسم الشخصي",
+  "auth_lastName": "الاسم العائلي",
+  "auth_loginSubtitle": "سجل دخولك لتجعل صوتك مسموعاً",
+  "auth_registerSubtitle": "أنشئ حسابك المدني في صوتي",
+  "auth_noAccount": "ليس لديك حساب؟ سجل الآن",
+  "auth_hasAccount": "لديك حساب بالفعل؟ تسجيل الدخول",
+  "auth_logout": "تسجيل الخروج",
+  "auth_logoutConfirm": "هل أنت متأكد من رغبتك في تسجيل الخروج؟",
+  "auth_accountSuspended": "الحساب معلق",
+  "auth_accountSuspendedMsg": "تم تعليق حسابك من قِبل الإدارة. يرجى التواصل مع الدعم الفني.",
+  "auth_accountPending": "الحساب في انتظار التفعيل",
+  "auth_accountPendingMsg": "حسابك في انتظار موافقة المسؤول. لا يلزم أي رابط تفعيل عبر البريد الإلكتروني؛ سيقوم المسؤول بتفعيل حسابك قريباً.",
+  "auth_invalidCredentials": "البريد الإلكتروني أو كلمة المرور غير صحيحة.",
+  "auth_duplicateUser": "البريد الإلكتروني أو اسم المستخدم مستخدم بالفعل.",
+
+  "poll_createTitle": "إنشاء استطلاع رأي",
+  "poll_editTitle": "تعديل الاستطلاع",
+  "poll_question": "السؤال أو العنوان",
+  "poll_description": "الوصف (اختياري)",
+  "poll_options": "خيارات التصويت",
+  "poll_addOption": "إضافة خيار",
+  "poll_endDate": "تاريخ الانتهاء",
+  "poll_vote": "تصويت",
+  "poll_voted": "تم التصويت",
+  "poll_results": "النتائج",
+  "poll_totalVotes": "{count} صوت",
+  "@poll_totalVotes": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "poll_voteSuccess": "تم تسجيل تصويتك بنجاح!",
+  "poll_alreadyVoted": "لقد قمت بالتصويت في هذا الاستطلاع مسبقاً.",
+  "poll_closedNotice": "هذا الاستطلاع مغلق.",
+  "poll_resultsAfterClosure": "ستكون النتائج متاحة بعد إغلاق الاستطلاع.",
+  "poll_voteToSeeResults": "صوّت للاطلاع على النتائج المباشرة.",
+  "poll_participants": "المشاركون",
+  "poll_participantsHidden": "أسماء المشاركين مخفية في هذا الاستطلاع.",
+  "poll_empty": "لم يتم العثور على أي استطلاع.",
+  "poll_publish": "نشر الاستطلاع",
+  "poll_close": "إغلاق الاستطلاع",
+
+  "petition_createTitle": "إطلاق عريضة جديدة",
+  "petition_title": "عنوان العريضة",
+  "petition_description": "تفاصيل العريضة",
+  "petition_targetSignatures": "الهدف من التوقيعات",
+  "petition_sign": "توقيع العريضة",
+  "petition_signed": "تم التوقيع",
+  "petition_signSuccess": "تم تسجيل توقيعك بنجاح!",
+  "petition_alreadySigned": "لقد وقعت على هذه العريضة بالفعل.",
+  "petition_progress": "{current} من {target} توقيع",
+  "@petition_progress": {
+    "placeholders": {
+      "current": { "type": "int" },
+      "target": { "type": "int" }
+    }
+  },
+  "petition_totalSignatures": "{count} توقيع",
+  "@petition_totalSignatures": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "petition_closedNotice": "هذه العريضة مغلقة.",
+  "petition_empty": "لم يتم العثور على أي عريضة.",
+  "petition_publish": "نشر العريضة",
+  "petition_close": "إغلاق العريضة",
+
+  "profile_settings": "الإعدادات",
+  "profile_language": "اللغة",
+  "profile_french": "Français (الفرنسية)",
+  "profile_arabic": "العربية",
+  "profile_english": "English (الإنجليزية)",
+  "profile_myActivity": "نشاطي",
+  "profile_myPolls": "استطلاعاتي",
+  "profile_myPetitions": "عرائضي",
+  "profile_myGroups": "مجموعاتي",
+
+  "realtime_connected": "البث المباشر متصل",
+  "realtime_reconnecting": "جارٍ إعادة الاتصال المباشر...",
+  "realtime_disconnected": "البث المباشر غير متصل"
+}

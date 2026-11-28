@@ -1,0 +1,117 @@
+{
+  "@@locale": "en",
+  "appName": "SAWTY",
+  "appSlogan": "My voice is heard",
+
+  "common_cancel": "Cancel",
+  "common_confirm": "Confirm",
+  "common_retry": "Retry",
+  "common_save": "Save",
+  "common_delete": "Delete",
+  "common_close": "Close",
+  "common_loading": "Loading...",
+  "common_error": "An error occurred",
+  "common_offline": "No internet connection",
+  "common_pullToRefresh": "Pull to refresh",
+  "common_seeAll": "See all",
+  "common_search": "Search...",
+  "common_filter": "Filter",
+  "common_all": "All",
+  "common_active": "Active",
+  "common_closed": "Closed",
+  "common_draft": "Draft",
+
+  "nav_home": "Home",
+  "nav_polls": "Polls",
+  "nav_petitions": "Petitions",
+  "nav_groups": "Groups",
+  "nav_notifications": "Notifications",
+  "nav_profile": "Profile",
+
+  "auth_login": "Login",
+  "auth_register": "Register",
+  "auth_email": "Email address",
+  "auth_password": "Password",
+  "auth_username": "Username",
+  "auth_firstName": "First name",
+  "auth_lastName": "Last name",
+  "auth_loginSubtitle": "Sign in to make your voice heard",
+  "auth_registerSubtitle": "Create your SAWTY citizen account",
+  "auth_noAccount": "Don't have an account? Sign up",
+  "auth_hasAccount": "Already have an account? Sign in",
+  "auth_logout": "Logout",
+  "auth_logoutConfirm": "Are you sure you want to log out?",
+  "auth_accountSuspended": "Account Suspended",
+  "auth_accountSuspendedMsg": "Your account has been suspended by an administrator. Please contact support for assistance.",
+  "auth_accountPending": "Account Pending Activation",
+  "auth_accountPendingMsg": "Your account is awaiting approval from an administrator. No email verification link is required — an admin will activate your access shortly.",
+  "auth_invalidCredentials": "Invalid email or password.",
+  "auth_duplicateUser": "This email or username is already taken.",
+
+  "poll_createTitle": "Create a Poll",
+  "poll_editTitle": "Edit Poll",
+  "poll_question": "Question or title",
+  "poll_description": "Description (optional)",
+  "poll_options": "Vote options",
+  "poll_addOption": "Add an option",
+  "poll_endDate": "End date",
+  "poll_vote": "Vote",
+  "poll_voted": "Voted",
+  "poll_results": "Results",
+  "poll_totalVotes": "{count} vote(s)",
+  "@poll_totalVotes": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "poll_voteSuccess": "Your vote has been cast successfully!",
+  "poll_alreadyVoted": "You have already voted in this poll.",
+  "poll_closedNotice": "This poll is closed.",
+  "poll_resultsAfterClosure": "Results will be available once the poll is closed.",
+  "poll_voteToSeeResults": "Vote to view live results.",
+  "poll_participants": "Participants",
+  "poll_participantsHidden": "Participant identities are hidden for this poll.",
+  "poll_empty": "No polls found.",
+  "poll_publish": "Publish Poll",
+  "poll_close": "Close Poll",
+
+  "petition_createTitle": "Start a Petition",
+  "petition_title": "Petition title",
+  "petition_description": "Detailed description",
+  "petition_targetSignatures": "Target signatures",
+  "petition_sign": "Sign Petition",
+  "petition_signed": "Signed",
+  "petition_signSuccess": "Your signature has been registered successfully!",
+  "petition_alreadySigned": "You have already signed this petition.",
+  "petition_progress": "{current} of {target} signatures",
+  "@petition_progress": {
+    "placeholders": {
+      "current": { "type": "int" },
+      "target": { "type": "int" }
+    }
+  },
+  "petition_totalSignatures": "{count} signature(s)",
+  "@petition_totalSignatures": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "petition_closedNotice": "This petition is closed.",
+  "petition_empty": "No petitions found.",
+  "petition_publish": "Publish Petition",
+  "petition_close": "Close Petition",
+
+  "profile_settings": "Settings",
+  "profile_language": "Language",
+  "profile_french": "Français (French)",
+  "profile_arabic": "العربية (Arabic)",
+  "profile_english": "English",
+  "profile_myActivity": "My Activity",
+  "profile_myPolls": "My Polls",
+  "profile_myPetitions": "My Petitions",
+  "profile_myGroups": "My Groups",
+
+  "realtime_connected": "Real-time connected",
+  "realtime_reconnecting": "Reconnecting real-time...",
+  "realtime_disconnected": "Real-time offline"
+}

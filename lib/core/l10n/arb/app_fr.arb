@@ -1,0 +1,117 @@
+{
+  "@@locale": "fr",
+  "appName": "SAWTY",
+  "appSlogan": "Votre voix est entendue",
+
+  "common_cancel": "Annuler",
+  "common_confirm": "Confirmer",
+  "common_retry": "Réessayer",
+  "common_save": "Enregistrer",
+  "common_delete": "Supprimer",
+  "common_close": "Fermer",
+  "common_loading": "Chargement...",
+  "common_error": "Une erreur est survenue",
+  "common_offline": "Aucune connexion Internet",
+  "common_pullToRefresh": "Tirez pour actualiser",
+  "common_seeAll": "Voir tout",
+  "common_search": "Rechercher...",
+  "common_filter": "Filtrer",
+  "common_all": "Tous",
+  "common_active": "Actif",
+  "common_closed": "Clôturé",
+  "common_draft": "Brouillon",
+
+  "nav_home": "Accueil",
+  "nav_polls": "Sondages",
+  "nav_petitions": "Pétitions",
+  "nav_groups": "Groupes",
+  "nav_notifications": "Notifications",
+  "nav_profile": "Profil",
+
+  "auth_login": "Connexion",
+  "auth_register": "Inscription",
+  "auth_email": "Adresse e-mail",
+  "auth_password": "Mot de passe",
+  "auth_username": "Nom d'utilisateur",
+  "auth_firstName": "Prénom",
+  "auth_lastName": "Nom",
+  "auth_loginSubtitle": "Connectez-vous pour faire entendre votre voix",
+  "auth_registerSubtitle": "Créez votre compte citoyen SAWTY",
+  "auth_noAccount": "Vous n'avez pas de compte ? S'inscrire",
+  "auth_hasAccount": "Vous avez déjà un compte ? Se connecter",
+  "auth_logout": "Déconnexion",
+  "auth_logoutConfirm": "Êtes-vous sûr de vouloir vous déconnecter ?",
+  "auth_accountSuspended": "Compte suspendu",
+  "auth_accountSuspendedMsg": "Votre compte a été suspendu par un administrateur. Contactez le support pour plus d'informations.",
+  "auth_accountPending": "Compte en attente d'activation",
+  "auth_accountPendingMsg": "Votre compte est en attente de validation par un administrateur. Aucune confirmation par e-mail n'est nécessaire : un administrateur activera votre accès prochainement.",
+  "auth_invalidCredentials": "Email ou mot de passe incorrect.",
+  "auth_duplicateUser": "Cet email ou nom d'utilisateur est déjà utilisé.",
+
+  "poll_createTitle": "Créer un sondage",
+  "poll_editTitle": "Modifier le sondage",
+  "poll_question": "Question ou titre",
+  "poll_description": "Description (facultative)",
+  "poll_options": "Options de vote",
+  "poll_addOption": "Ajouter une option",
+  "poll_endDate": "Date de fin",
+  "poll_vote": "Voter",
+  "poll_voted": "A voté",
+  "poll_results": "Résultats",
+  "poll_totalVotes": "{count} vote(s)",
+  "@poll_totalVotes": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "poll_voteSuccess": "Votre vote a été enregistré avec succès !",
+  "poll_alreadyVoted": "Vous avez déjà voté pour ce sondage.",
+  "poll_closedNotice": "Ce sondage est clôturé.",
+  "poll_resultsAfterClosure": "Les résultats seront disponibles à la clôture du sondage.",
+  "poll_voteToSeeResults": "Votez pour afficher les résultats immédiats.",
+  "poll_participants": "Participants",
+  "poll_participantsHidden": "Les participants sont masqués pour ce sondage.",
+  "poll_empty": "Aucun sondage trouvé.",
+  "poll_publish": "Publier le sondage",
+  "poll_close": "Clôturer le sondage",
+
+  "petition_createTitle": "Lancer une pétition",
+  "petition_title": "Titre de la pétition",
+  "petition_description": "Description détaillée",
+  "petition_targetSignatures": "Objectif de signatures",
+  "petition_sign": "Signer la pétition",
+  "petition_signed": "Pétition signée",
+  "petition_signSuccess": "Votre signature a été enregistrée avec succès !",
+  "petition_alreadySigned": "Vous avez déjà signé cette pétition.",
+  "petition_progress": "{current} sur {target} signatures",
+  "@petition_progress": {
+    "placeholders": {
+      "current": { "type": "int" },
+      "target": { "type": "int" }
+    }
+  },
+  "petition_totalSignatures": "{count} signature(s)",
+  "@petition_totalSignatures": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "petition_closedNotice": "Cette pétition est clôturée.",
+  "petition_empty": "Aucune pétition trouvée.",
+  "petition_publish": "Publier la pétition",
+  "petition_close": "Clôturer la pétition",
+
+  "profile_settings": "Paramètres",
+  "profile_language": "Langue",
+  "profile_french": "Français",
+  "profile_arabic": "العربية (Arabe)",
+  "profile_english": "English (Anglais)",
+  "profile_myActivity": "Mon activité",
+  "profile_myPolls": "Mes sondages",
+  "profile_myPetitions": "Mes pétitions",
+  "profile_myGroups": "Mes groupes",
+
+  "realtime_connected": "Temps réel actif",
+  "realtime_reconnecting": "Reconnexion en temps réel...",
+  "realtime_disconnected": "Temps réel hors ligne"
+}
